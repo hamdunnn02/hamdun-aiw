@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f7f5" />
+  <title>HAMDUN AI — Your AI. Your Intelligence.</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span>✳</span></div>
+        <div><strong>HAMDUN</strong><small>AI ASSISTANT</small></div>
+      </div>
+      <button class="new-chat" id="newChat"><span>＋</span> Percakapan baru</button>
+      <div class="side-label">RIWAYAT</div>
+      <div class="history" id="history"></div>
+      <div class="sidebar-bottom">
+        <div class="profile-mark">N</div>
+        <div class="profile-copy"><strong>HAMDUN AI</strong><small>Personal assistant</small></div>
+        <button class="icon-btn" id="clearAll" title="Hapus semua riwayat" aria-label="Hapus semua riwayat">⋯</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Buka menu">☰</button>
+        <div class="topbar-title">HAMDUN <span class="model-pill">AI</span></div>
+        <button class="icon-btn" id="themeBtn" title="Ganti tema" aria-label="Ganti tema">☼</button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-symbol">✳</div>
+          <div class="eyebrow">YOUR INTELLIGENT ASSISTANT</div>
+          <h1>Ide besar dimulai<br/>dari <span>satu pertanyaan.</span></h1>
+          <p>Tanyakan apa saja. HAMDUN siap membantumu berpikir, belajar, dan berkarya.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Bantu aku membuat ide proyek kreatif yang menarik."><span>✧</span><b>Jelajahi ide</b><small>Temukan inspirasi baru</small></button>
+            <button class="suggestion" data-prompt="Jelaskan konsep teknologi AI dengan bahasa sederhana."><span>⌘</span><b>Belajar sesuatu</b><small>Pahami topik yang rumit</small></button>
+            <button class="suggestion" data-prompt="Bantu aku membuat rencana belajar yang teratur."><span>▤</span><b>Buat rencana</b><small>Atur langkah berikutnya</small></button>
+            <button class="suggestion" data-prompt="Bantu aku menulis kode HTML untuk halaman web sederhana."><span>⌁</span><b>Tulis kode</b><small>Mulai bangun sesuatu</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Kirim pesan ke HAMDUN..." autocomplete="off"></textarea>
+          <div class="composer-bottom">
+            <span class="composer-hint"><span class="status-dot"></span> HAMDUN siap membantu</span>
+            <button class="send-btn" id="sendBtn" type="submit" aria-label="Kirim pesan">↑</button>
+          </div>
+        </form>
+        <p class="disclaimer">HAMDUN dapat membuat kesalahan. Periksa kembali informasi penting.</p>
+      </footer>
+    </main>
+  </div>
+  <div class="mobile-scrim" id="scrim"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
